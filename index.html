@@ -16,7 +16,6 @@ body {
   line-height: 1.6;
   overflow-x: hidden;
 }
-/* BACKGROUND AMBIENT */
 body::before {
   content: '';
   position: fixed;
@@ -29,12 +28,9 @@ body::before {
   z-index: 0;
   pointer-events: none;
 }
-/* NAV */
 nav {
   position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
+  top: 0; left: 0; right: 0;
   z-index: 100;
   background: rgba(10,10,11,0.85);
   backdrop-filter: blur(20px);
@@ -46,195 +42,63 @@ nav {
   align-items: center;
   justify-content: space-between;
 }
-.nav-brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-weight: 700;
-  font-size: 18px;
-  color: #f5f5f5;
-  text-decoration: none;
-}
+.nav-brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 18px; color: #f5f5f5; text-decoration: none; }
 .nav-brand span { color: #ef4444; }
-.nav-links { display: flex; gap: 8px; }
 .nav-links a {
-  color: #888;
-  text-decoration: none;
-  font-size: 14px;
-  padding: 8px 16px;
-  border-radius: 8px;
-  transition: all 0.2s;
-  font-weight: 500;
+  color: #888; text-decoration: none; font-size: 14px; padding: 8px 16px;
+  border-radius: 8px; transition: all 0.2s; font-weight: 500;
 }
 .nav-links a:hover { color: #fff; background: rgba(255,255,255,0.06); }
-/* HERO */
 .hero {
-  position: relative;
-  z-index: 1;
+  position: relative; z-index: 1;
   min-height: 70vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 120px 24px 80px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; padding: 120px 24px 80px;
 }
 .hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(239,68,68,0.1);
-  border: 1px solid rgba(239,68,68,0.2);
-  color: #ef4444;
-  padding: 8px 20px;
-  border-radius: 100px;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.2);
+  color: #ef4444; padding: 8px 20px; border-radius: 100px;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.5px; text-transform: uppercase;
   margin-bottom: 32px;
 }
 .hero h1 {
-  font-size: clamp(40px, 8vw, 80px);
-  font-weight: 900;
-  line-height: 1.05;
-  letter-spacing: -2px;
-  max-width: 800px;
-  margin-bottom: 20px;
+  font-size: clamp(40px, 8vw, 80px); font-weight: 900; line-height: 1.05;
+  letter-spacing: -2px; max-width: 800px; margin-bottom: 20px;
 }
-.hero h1 em {
-  font-style: normal;
-  background: linear-gradient(135deg, #ef4444, #f97316);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-.hero p {
-  font-size: 18px;
-  color: #888;
-  max-width: 560px;
-  margin-bottom: 40px;
-}
-.hero-meta {
-  display: flex;
-  gap: 32px;
-  flex-wrap: wrap;
-  justify-content: center;
-}
-.hero-meta-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-}
-.hero-meta-item .num {
-  font-size: 32px;
-  font-weight: 800;
-  color: #fff;
-  font-family: 'JetBrains Mono', monospace;
-}
-.hero-meta-item .label {
-  font-size: 13px;
-  color: #666;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-/* SECTIONS */
+.hero h1 em { font-style: normal; background: linear-gradient(135deg, #ef4444, #f97316); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.hero p { font-size: 18px; color: #888; max-width: 560px; margin-bottom: 40px; }
+.hero-meta { display: flex; gap: 32px; flex-wrap: wrap; justify-content: center; }
+.hero-meta-item { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.hero-meta-item .num { font-size: 32px; font-weight: 800; color: #fff; font-family: 'JetBrains Mono', monospace; }
+.hero-meta-item .label { font-size: 13px; color: #666; text-transform: uppercase; letter-spacing: 1px; }
 section { position: relative; z-index: 1; padding: 80px 24px; }
 .section-inner { max-width: 1100px; margin: 0 auto; }
-.section-label {
-  display: inline-block;
-  font-size: 12px;
-  font-weight: 700;
-  color: #ef4444;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  margin-bottom: 12px;
-  font-family: 'JetBrains Mono', monospace;
-}
-.section-title {
-  font-size: clamp(28px, 4vw, 44px);
-  font-weight: 800;
-  letter-spacing: -1px;
-  margin-bottom: 16px;
-}
-.section-sub {
-  color: #666;
-  font-size: 16px;
-  max-width: 600px;
-  margin-bottom: 48px;
-}
-/* TABLE WRAPPER */
-.table-wrapper {
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 16px;
-  overflow: hidden;
-  margin-bottom: 48px;
-}
+.section-label { display: inline-block; font-size: 12px; font-weight: 700; color: #ef4444; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; font-family: 'JetBrains Mono', monospace; }
+.section-title { font-size: clamp(28px, 4vw, 44px); font-weight: 800; letter-spacing: -1px; margin-bottom: 16px; }
+.section-sub { color: #666; font-size: 16px; max-width: 600px; margin-bottom: 48px; }
+.table-wrapper { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; overflow: hidden; margin-bottom: 48px; }
 .table-scroll { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; min-width: 700px; }
-thead th {
-  text-align: left;
-  padding: 16px 20px;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
-  color: #666;
-  font-weight: 600;
-  border-bottom: 1px solid rgba(255,255,255,0.06);
-  background: rgba(255,255,255,0.02);
-}
-tbody td {
-  padding: 16px 20px;
-  font-size: 14px;
-  border-bottom: 1px solid rgba(255,255,255,0.04);
-  vertical-align: middle;
-}
+thead th { text-align: left; padding: 16px 20px; font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: #666; font-weight: 600; border-bottom: 1px solid rgba(255,255,255,0.06); background: rgba(255,255,255,0.02); }
+tbody td { padding: 16px 20px; font-size: 14px; border-bottom: 1px solid rgba(255,255,255,0.04); vertical-align: middle; }
 tbody tr:last-child td { border-bottom: none; }
 tbody tr:hover { background: rgba(255,255,255,0.03); }
-.tag {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 600;
-}
+.tag { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; }
 .tag-green { background: rgba(34,197,94,0.15); color: #22c55e; }
 .tag-red { background: rgba(239,68,68,0.15); color: #ef4444; }
 .tag-amber { background: rgba(245,158,11,0.15); color: #f59e0b; }
-.tag-blue { background: rgba(59,130,246,0.15); color: #3b82f6; }
 .tag-gray { background: rgba(255,255,255,0.06); color: #888; }
-.badge-star { color: #f59e0b; font-size: 16px; margin-right: 4px; }
-.metric {
-  font-family: 'JetBrains Mono', monospace;
-  font-weight: 600;
-  font-size: 15px;
-}
+.tag-no { background: rgba(255,255,255,0.03); color: #555; }
+.metric { font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 15px; }
 .metric-good { color: #22c55e; }
 .metric-warn { color: #f59e0b; }
 .metric-bad { color: #ef4444; }
-/* CARDS GRID */
+.metric-zero { color: #555; }
 .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-bottom: 48px; }
-.card {
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 16px;
-  padding: 28px;
-  transition: all 0.25s;
-}
+.card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 16px; padding: 28px; transition: all 0.25s; }
 .card:hover { border-color: rgba(255,255,255,0.12); transform: translateY(-2px); }
-.card-rank {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  font-size: 16px;
-  font-weight: 800;
-  margin-bottom: 16px;
-}
+.card-rank { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; font-size: 16px; font-weight: 800; margin-bottom: 16px; }
 .card-rank.gold { background: rgba(245,158,11,0.15); color: #f59e0b; }
 .card-rank.silver { background: rgba(148,163,184,0.15); color: #94a3b8; }
 .card-rank.bronze { background: rgba(180,83,9,0.15); color: #b45309; }
@@ -244,88 +108,20 @@ tbody tr:hover { background: rgba(255,255,255,0.03); }
 .card .stat { display: flex; flex-direction: column; }
 .card .stat-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; font-size: 18px; color: #f5f5f5; }
 .card .stat-label { font-size: 11px; color: #555; text-transform: uppercase; letter-spacing: 0.5px; }
-.card .insight {
-  font-size: 14px;
-  color: #aaa;
-  padding-top: 16px;
-  border-top: 1px solid rgba(255,255,255,0.06);
-}
+.card .insight { font-size: 14px; color: #aaa; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.06); }
 .card .insight strong { color: #f5f5f5; }
-/* OPPORTUNITY CARD */
-.opp-card {
-  background: rgba(239,68,68,0.05);
-  border: 1px solid rgba(239,68,68,0.12);
-  border-radius: 16px;
-  padding: 28px;
-  margin-bottom: 16px;
-  transition: all 0.25s;
-}
+.opp-card { background: rgba(239,68,68,0.05); border: 1px solid rgba(239,68,68,0.12); border-radius: 16px; padding: 28px; margin-bottom: 16px; transition: all 0.25s; }
 .opp-card:hover { border-color: rgba(239,68,68,0.25); }
-.opp-card .opp-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: rgba(239,68,68,0.15);
-  color: #ef4444;
-  font-size: 13px;
-  font-weight: 800;
-  margin-bottom: 12px;
-}
+.opp-card .opp-num { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(239,68,68,0.15); color: #ef4444; font-size: 13px; font-weight: 800; margin-bottom: 12px; }
 .opp-card h4 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .opp-card p { font-size: 14px; color: #aaa; line-height: 1.7; }
-.opp-card .action {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 8px 16px;
-  background: rgba(239,68,68,0.1);
-  border: 1px solid rgba(239,68,68,0.2);
-  border-radius: 8px;
-  color: #ef4444;
-  font-size: 13px;
-  font-weight: 600;
-}
-/* SUMMARY TABLE */
+.opp-card .action { display: inline-block; margin-top: 12px; padding: 8px 16px; background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.2); border-radius: 8px; color: #ef4444; font-size: 13px; font-weight: 600; }
 .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 48px; }
-.summary-card {
-  background: rgba(255,255,255,0.03);
-  border: 1px solid rgba(255,255,255,0.06);
-  border-radius: 12px;
-  padding: 24px;
-  text-align: center;
-}
-.summary-card .num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 28px;
-  font-weight: 800;
-  color: #f5f5f5;
-}
-.summary-card .label {
-  font-size: 12px;
-  color: #666;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-top: 4px;
-}
-.summary-card .sub-label {
-  font-size: 12px;
-  color: #444;
-  margin-top: 4px;
-}
-/* FOOTER */
-footer {
-  position: relative;
-  z-index: 1;
-  text-align: center;
-  padding: 48px 24px;
-  border-top: 1px solid rgba(255,255,255,0.06);
-  color: #444;
-  font-size: 13px;
-}
+.summary-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 24px; text-align: center; }
+.summary-card .num { font-family: 'JetBrains Mono', monospace; font-size: 28px; font-weight: 800; color: #f5f5f5; }
+.summary-card .label { font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+footer { position: relative; z-index: 1; text-align: center; padding: 48px 24px; border-top: 1px solid rgba(255,255,255,0.06); color: #444; font-size: 13px; }
 footer strong { color: #666; }
-/* RESPONSIVE */
 @media (max-width: 768px) {
   .hero { padding: 100px 16px 60px; }
   section { padding: 60px 16px; }
@@ -333,12 +129,6 @@ footer strong { color: #666; }
   .cards-grid { grid-template-columns: 1fr; }
   .nav-links { display: none; }
 }
-/* GLOW PULSE */
-@keyframes pulse-glow {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.7; }
-}
-.glow-pulse { animation: pulse-glow 2s ease-in-out infinite; }
 </style>
 </head>
 <body>
@@ -383,7 +173,7 @@ footer strong { color: #666; }
   <div class="section-inner">
     <div class="section-label">① Cruzamento</div>
     <h2 class="section-title">Anúncio × Post × Resultado</h2>
-    <p class="section-sub">Cada anúncio mapeado ao post original do Instagram com métricas reais de performance.</p>
+    <p class="section-sub">Cada anúncio mapeado ao post original do Instagram com métricas reais de performance. Dados de 22/05 a 04/06.</p>
 
     <div class="table-wrapper">
       <div class="table-scroll">
@@ -400,17 +190,17 @@ footer strong { color: #666; }
           <tbody>
             <tr>
               <td><strong>🇮🇹 Jaqueta Milano</strong></td>
-              <td>Look Milano vs Dallas<br><span style="color:#666;font-size:12px;">📅 2 dias atrás</span></td>
+              <td>Look Milano vs Dallas</td>
               <td><span class="metric metric-good">39 msg · R$ 2,52 ⭐</span></td>
               <td><span class="tag tag-red">Pausado</span></td>
               <td><span style="color:#666;">ESGOTOU ✅</span></td>
             </tr>
             <tr>
               <td><strong>🔥 Pensa nesse nível</strong></td>
-              <td>Mindset / processo<br><span style="color:#666;font-size:12px;">📅 8 dias atrás</span></td>
+              <td>Mindset / processo</td>
               <td><span class="metric metric-warn">7 msg · R$ 7,04</span></td>
               <td><span class="tag tag-red">Pausado</span></td>
-              <td><span style="color:#666;">Produto esgotou?</span></td>
+              <td><span style="color:#666;">Esgotou?</span></td>
             </tr>
             <tr>
               <td><strong>🔥 Poliamida (msg)</strong></td>
@@ -421,7 +211,7 @@ footer strong { color: #666; }
             </tr>
             <tr>
               <td><strong>Versatilidade</strong></td>
-              <td>Look Tricot Champy<br><span style="color:#666;font-size:12px;">📅 10 dias atrás</span></td>
+              <td>Look Tricot Champy</td>
               <td><span class="metric metric-bad">3 msg · R$ 16,44</span></td>
               <td><span class="tag tag-red">Pausado</span></td>
               <td><span style="color:#666;">Custo elevado</span></td>
@@ -440,59 +230,25 @@ footer strong { color: #666; }
               <td><span class="tag tag-green">Ativo ✅</span></td>
               <td><span style="color:#22c55e;">Tráfego</span></td>
             </tr>
+            <tr>
+              <td><strong>🔥 Final de semana</strong></td>
+              <td>Post fim de semana</td>
+              <td><span class="metric metric-zero">0 · R$ 6,64</span></td>
+              <td><span class="tag tag-gray">Não entregou</span></td>
+              <td><span style="color:#666;">Sem resultado</span></td>
+            </tr>
+            <tr>
+              <td><strong>🍂 Clima virou</strong></td>
+              <td>Post outono/inverno</td>
+              <td><span class="metric metric-zero">0 · R$ 5,68</span></td>
+              <td><span class="tag tag-gray">Não entregou</span></td>
+              <td><span style="color:#666;">Sem resultado</span></td>
+            </tr>
           </tbody>
         </table>
       </div>
     </div>
 
-    <div class="section-label">🆕 Novos Anúncios</div>
-    <h2 class="section-title" style="font-size:clamp(20px,3vw,32px);">Anúncios recém-subidos</h2>
-    <p class="section-sub" style="margin-bottom:24px;">Substituições e lançamentos que entraram no lugar dos produtos esgotados.</p>
-    <div class="table-wrapper">
-      <div class="table-scroll">
-        <table>
-          <thead>
-            <tr>
-              <th>Anúncio</th>
-              <th>Post / Estratégia</th>
-              <th>Classificação</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>❤️ O amor está nos detalhes</strong></td>
-              <td>Campanha Namorados (3-4 dias)</td>
-              <td><span class="tag tag-amber">Substituição</span></td>
-            </tr>
-            <tr>
-              <td><strong>🌲 Suéter Forest</strong></td>
-              <td>Post Suéter (6 dias atrás)</td>
-              <td><span class="tag tag-blue">Produto Novo</span></td>
-            </tr>
-            <tr>
-              <td><strong>☀️ Verão, Réveillon</strong></td>
-              <td>Antecipação sazonal</td>
-              <td><span class="tag tag-blue">Sazonal</span></td>
-            </tr>
-            <tr>
-              <td><strong>🖤 Dbala 3 Anos</strong></td>
-              <td>Aniversário loja</td>
-              <td><span class="tag tag-blue">Evento</span></td>
-            </tr>
-            <tr>
-              <td><strong>🎁 Caixa Misteriosa</strong></td>
-              <td>Promoção surpresa</td>
-              <td><span class="tag tag-blue">Promoção</span></td>
-            </tr>
-            <tr>
-              <td><strong>⚡ Aquecimento Black</strong></td>
-              <td>Pré-Black Friday</td>
-              <td><span class="tag tag-blue">Antecipação</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -524,7 +280,7 @@ footer strong { color: #666; }
           </div>
         </div>
         <div class="insight">
-          <strong>💡 Por que funcionou:</strong> Mostrava 2 opções estilosas (Milano vs Dallas), dava escolha pro cliente. Conteúdo aspiracional + informação prática de styling.<br>
+          <strong>💡 Por que funcionou:</strong> Mostrava 2 opções estilosas, dava escolha pro cliente. Conteúdo aspiracional + informação prática de styling.<br>
           <strong style="color:#22c55e;">✅ ESGOTADO — mas o formato é replicável.</strong>
         </div>
       </div>
@@ -592,29 +348,29 @@ footer strong { color: #666; }
     <div class="opp-card">
       <div class="opp-num">1</div>
       <h4>🔄 Milano → Bomber Dallas</h4>
-      <p>A Jaqueta Milano <strong>ESGOTOU</strong>, mas o post de comparação Milano vs Dallas está no ar há 2 dias. As <strong>39 pessoas</strong> que mandaram mensagem pela Milano podem se interessar pela <strong>Bomber Dallas</strong> — mesmo estilo, mesmo público.</p>
+      <p>A Jaqueta Milano <strong>ESGOTOU</strong>, mas as <strong>39 pessoas</strong> que mandaram mensagem por ela queriam aquele estilo. A Bomber Dallas é a alternativa natural — mesmo público, mesmo formato de comparação.</p>
       <span class="action">🎯 Criar anúncio "Gostou da Milano? Conheça a Bomber Dallas"</span>
     </div>
 
     <div class="opp-card">
       <div class="opp-num">2</div>
       <h4>📐 Formato "Comparação" = ouro</h4>
-      <p>O melhor criativo não foi um produto isolado — foi a <strong>COMPARAÇÃO entre duas opções</strong>. Esse formato pode ser replicado para Suéter Forest vs Suéter Barroco, Poliamida vs Alfaiataria, Kit Inverno vs Kit Verão.</p>
-      <span class="action">📝 Criar 3 novos anúncios no formato comparação</span>
+      <p>O melhor criativo não foi um produto isolado — foi a <strong>COMPARAÇÃO entre duas opções</strong>. Esse formato pode ser replicado pros novos produtos que você subiu.</p>
+      <span class="action">📝 Criar anúncios no formato comparação</span>
     </div>
 
     <div class="opp-card">
       <div class="opp-num">3</div>
       <h4>🎯 Retargeting de quem mandou mensagem</h4>
-      <p>As <strong>~50 pessoas</strong> que conversaram pelo WhatsApp nos últimos 15 dias e não compraram (estoque esgotou) podem ser reimpactadas com Bomber Dallas, Suéter Forest ou Caixa Misteriosa.</p>
+      <p>As <strong>~50 pessoas</strong> que conversaram pelo WhatsApp nos últimos 15 dias e não compraram (produto esgotou) podem ser reimpactadas com os novos produtos.</p>
       <span class="action">📋 Criar lista de retargeting + anúncio específico</span>
     </div>
 
     <div class="opp-card">
       <div class="opp-num">4</div>
-      <h4>🌲 Suéter Forest — o próximo Milano?</h4>
-      <p>Produto novo, post há 6 dias, inverno chegando, <strong>mesmo público</strong> que comprou a Milano. Se criar um anúncio de <strong>MENSAGEM</strong> seguindo o mesmo formato de comparação da Milano, pode replicar o resultado.</p>
-      <span class="action">🚀 Criar anúncio MENSAGEM para Suéter Forest (formato Milano)</span>
+      <h4>🌲 Suéter Forest — aproveitar o momento</h4>
+      <p>Produto novo de inverno, mesmo público da Milano. Se criar um anúncio de <strong>MENSAGEM</strong> seguindo o mesmo formato que funcionou, pode replicar o resultado.</p>
+      <span class="action">🚀 Criar anúncio MENSAGEM para o novo produto</span>
     </div>
 
   </div>
@@ -625,28 +381,28 @@ footer strong { color: #666; }
   <div class="section-inner">
     <div class="section-label">④ Resumo Executivo</div>
     <h2 class="section-title">O que fazer — e quando</h2>
-    <p class="section-sub">Plano de ação priorizado para a reunião com Yuri.</p>
+    <p class="section-sub">Plano de ação priorizado pra levar pro Yuri.</p>
 
     <div class="summary-grid">
       <div class="summary-card">
         <div class="num" style="color:#22c55e;">✅</div>
         <div class="label">Manter ativos</div>
-        <div class="sub-label">Se liga nos kits + Poliamida visita</div>
+        <div class="sub-label">Kits + Poliamida visita</div>
       </div>
       <div class="summary-card">
         <div class="num" style="color:#ef4444;">🚀</div>
-        <div class="label">Criar hoje</div>
-        <div class="sub-label">Suéter Forest (MENSAGEM)</div>
+        <div class="label">Criar pra novos</div>
+        <div class="sub-label">Anúncios MENSAGEM</div>
       </div>
       <div class="summary-card">
         <div class="num" style="color:#f59e0b;">🎯</div>
-        <div class="label">Criar hoje</div>
-        <div class="sub-label">Retargeting ~50 leads</div>
+        <div class="label">Retargeting</div>
+        <div class="sub-label">~50 leads</div>
       </div>
       <div class="summary-card">
         <div class="num" style="color:#3b82f6;">📐</div>
-        <div class="label">Essa semana</div>
-        <div class="sub-label">3 anúncios formato comparação</div>
+        <div class="label">Replicar formato</div>
+        <div class="sub-label">Comparação de looks</div>
       </div>
       <div class="summary-card">
         <div class="num" style="color:#ef4444;">⏸️</div>
@@ -655,8 +411,8 @@ footer strong { color: #666; }
       </div>
       <div class="summary-card">
         <div class="num" style="color:#22c55e;">📈</div>
-        <div class="label">Subir orçamento</div>
-        <div class="sub-label">Kits (se CPA permitir)</div>
+        <div class="label">Subir verba</div>
+        <div class="sub-label">Kits (se CPA ok)</div>
       </div>
     </div>
 
@@ -679,7 +435,7 @@ footer strong { color: #666; }
               <td><span class="tag tag-green">Ativo</span></td>
             </tr>
             <tr>
-              <td><strong>🚀 Criar anúncio</strong> Suéter Forest formato MENSAGEM</td>
+              <td><strong>🚀 Criar anúncio</strong> pros novos produtos formato MENSAGEM</td>
               <td>Hoje</td>
               <td><span class="metric metric-good">Alto</span></td>
               <td><span class="tag tag-amber">Pendente</span></td>
@@ -718,7 +474,7 @@ footer strong { color: #666; }
 
 <footer>
   Relatório gerado em <strong>04/06/2026</strong> · Dbala Conceito × Análise de Performance<br>
-  Dados: 15 dias · R$ 251 investidos · ~50 conversas geradas
+  Dados: 15 dias · R$ 251 investidos · 8 anúncios no período · ~50 conversas geradas
 </footer>
 
 </body>
